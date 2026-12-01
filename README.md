@@ -16,6 +16,6 @@
 | 02 | Module02_OOP | Lab02_Properties | сдано |
 | 02 | Module02_OOP | Lab03_Inheritance | сдано |
 | 02 | Module02_OOP | Lab04_AbstractInterface | сдано |
-
+| 02 | Module02_OOP | Lab06_Library | сдано |
 ## Заметки
 
