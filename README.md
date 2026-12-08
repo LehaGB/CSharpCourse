@@ -17,5 +17,8 @@
 | 02 | Module02_OOP | Lab03_Inheritance | сдано |
 | 02 | Module02_OOP | Lab04_AbstractInterface | сдано |
 | 02 | Module02_OOP | Lab06_Library | сдано |
+| 03 | Module03_Collections | Lab07_List | сдано |
+| 03 | Module03_Collections | Lab08_Dictionary | сдано |
+| 03 | Module03_Collections | Lab09_Linq | сдано |
 ## Заметки
 
