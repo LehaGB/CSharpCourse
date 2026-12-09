@@ -20,5 +20,6 @@
 | 03 | Module03_Collections | Lab07_List | сдано |
 | 03 | Module03_Collections | Lab08_Dictionary | сдано |
 | 03 | Module03_Collections | Lab09_Linq | сдано |
+| 03 | Module03_Collections | Lab09_Linq (MovieCatalog) | сдано |
 ## Заметки
 
